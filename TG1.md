@@ -33,4 +33,4 @@ O produto a ser desenvolvido é um sistema de entrega de alimentos e produtos de
 *Segurança: Proteção dos dados pessoais e financeiros dos usuários, restaurantes e motoristas.
 *Integração com Parceiros: Facilidade de integração para restaurantes e supermercados parceiros, proporcionando uma adesão mais ampla.
 
-![contexto e caso de uso](https://drive.google.com/file/d/1x_poGVRZw480Ml_NvJ4HQ2DSqnE1RHo4/view?usp=drive_link)
+![contexto e caso de uso](https://drive.google.com/file/d/1x_poGVRZw480Ml_NvJ4HQ2DSqnE1RHo4/view?usp=sharing)
