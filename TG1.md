@@ -1,21 +1,21 @@
-#TG1 - Cenário de Negócio, Concepção do Sistema e Modelo de Caso de Uso
+# TG1 - Cenário de Negócio, Concepção do Sistema e Modelo de Caso de Uso
 
 Com a saída do Uber Eats do mercado de entrega de alimentos em 2023, o iFood se posiciona como o líder incontestável no setor no Brasil, detendo uma participação de mercado significativa de 83%. No entanto, esse domínio não está isento de desafios e críticas percebidas pelos usuários.
 
-##Cenário de Negócio / Concepção:
+## Cenário de Negócio / Concepção:
 
-###Problema ou Oportunidade Percebida:
+### Problema ou Oportunidade Percebida:
 
 O aumento da demanda por entregas de comida e compras online tem gerado uma necessidade crescente por serviços eficientes e confiáveis. No entanto, a experiência do usuário e a eficiência operacional podem ser comprometidas por problemas como atrasos nas entregas, qualidade inconsistente e altas taxas para restaurantes parceiros.
 
-###Razão ou Justificativa para Esta Demanda:
+### Razão ou Justificativa para Esta Demanda:
 
 A demanda por serviços de entrega está em constante crescimento, e a identificação de um problema ou oportunidade para melhorar a qualidade e eficiência desses serviços é crucial. Além disso, a retirada do Uber Eats do mercado em 2023 abriu espaço para aprimoramentos e inovações no setor, proporcionando uma oportunidade estratégica para consolidar a posição da empresa.
 Descrição Sucinta do Produto de Software:
 
 O produto a ser desenvolvido é um sistema de entrega de alimentos e produtos de supermercado que visa oferecer uma experiência eficiente e agradável para usuários finais, restaurantes parceiros e motoristas de entrega. O sistema incluirá funcionalidades como rastreamento em tempo real, avaliações e feedback, otimização de rotas, e integração com diferentes estabelecimentos comerciais.
 
-###Clientes, Usuários e Demais Envolvidos/Impactados:
+### Clientes, Usuários e Demais Envolvidos/Impactados:
 
 * Clientes: Usuários finais que utilizam o aplicativo para realizar pedidos de alimentos e produtos.
 * Restaurantes Parceiros: Estabelecimentos que integram o serviço para oferecer seus produtos aos clientes.
@@ -25,7 +25,7 @@ O produto a ser desenvolvido é um sistema de entrega de alimentos e produtos de
 
 
 
-###Principais Critérios de Qualidade para o Produto:
+### Principais Critérios de Qualidade para o Produto:
 
 * Eficiência Operacional: O sistema deve garantir a rápida e precisa execução dos pedidos, minimizando atrasos.
 * Experiência do Usuário: Interface intuitiva, fácil navegação e processos simples para melhorar a satisfação do cliente.
