@@ -29,9 +29,9 @@ O produto a ser desenvolvido é um sistema de entrega de alimentos e produtos de
 
 * Eficiência Operacional: O sistema deve garantir a rápida e precisa execução dos pedidos, minimizando atrasos.
 * Experiência do Usuário: Interface intuitiva, fácil navegação e processos simples para melhorar a satisfação do cliente.
-*Confiabilidade: Garantia de que o sistema esteja disponível e funcional em períodos críticos, sem falhas significativas.
-*Segurança: Proteção dos dados pessoais e financeiros dos usuários, restaurantes e motoristas.
-*Integração com Parceiros: Facilidade de integração para restaurantes e supermercados parceiros, proporcionando uma adesão mais ampla.
+* Confiabilidade: Garantia de que o sistema esteja disponível e funcional em períodos críticos, sem falhas significativas.
+* Segurança: Proteção dos dados pessoais e financeiros dos usuários, restaurantes e motoristas.
+* Integração com Parceiros: Facilidade de integração para restaurantes e supermercados parceiros, proporcionando uma adesão mais ampla.
 
 ## Modelo de casio de Uso:
 ![image](https://github.com/yangcunwozuisao/Desenvolvimento-de-Sistema-II/assets/144182720/36ba7e7a-6a33-48a6-a870-7ea9ad74b41c)
