@@ -33,6 +33,29 @@ O produto a ser desenvolvido é um sistema de entrega de alimentos e produtos de
 *Segurança: Proteção dos dados pessoais e financeiros dos usuários, restaurantes e motoristas.
 *Integração com Parceiros: Facilidade de integração para restaurantes e supermercados parceiros, proporcionando uma adesão mais ampla.
 
+## Modelo de casio de Uso:
+![image](https://github.com/yangcunwozuisao/Desenvolvimento-de-Sistema-II/assets/144182720/36ba7e7a-6a33-48a6-a870-7ea9ad74b41c)
+
+Claro, aqui está uma versão mais informal dos casos de uso:
+
+### Usuário Final (Cliente):
+
+* Fazer Pedido: Escolher o que quer comer, de onde e finalizar o pedido.
+* Seguir a Entrega: Ver onde está a comida, tipo quando você pede pizza e fica olhando pela janela para ver se o entregador chegou.
+* Dar uma Nota: Avaliar se a comida estava boa e se a entrega foi legal.
+
+### Restaurante Parceiro:
+
+* Receber Pedido: Ver o que a galera tá pedindo, preparar e entregar.
+* Mudar o Cardápio: Adicionar novos pratos ou tirar aqueles que não estão vendendo.
+* Ver Como Foi: Olhar quantos pratos vendeu e se a galera curtiu.
+
+### Motorista de Entrega:
+
+* Aceitar Pedido: Ver se tem pedido para entregar e aceitar se tiver.
+* Achar o Caminho: Não se perder no caminho até a casa do cliente.
+* Bater o Sino: Chegar lá e confirmar que a comida foi entregue.
+
 [link de diagrama de caso de uso](https://drive.google.com/file/d/1x_poGVRZw480Ml_NvJ4HQ2DSqnE1RHo4/view?usp=sharing)
 
 [Link da especificação de caso de uso](https://docs.google.com/spreadsheets/d/1dti6Ij9pWKEawt9mQuUHKH2R3cdOV6Ytl3ADiiVGDxE/edit?usp=sharing)
