@@ -36,8 +36,6 @@ O produto a ser desenvolvido é um sistema de entrega de alimentos e produtos de
 ## Modelo de casio de Uso:
 ![image](https://github.com/yangcunwozuisao/Desenvolvimento-de-Sistema-II/assets/144182720/36ba7e7a-6a33-48a6-a870-7ea9ad74b41c)
 
-Claro, aqui está uma versão mais informal dos casos de uso:
-
 ### Usuário Final (Cliente):
 
 * Fazer Pedido: Escolher o que quer comer, de onde e finalizar o pedido.
