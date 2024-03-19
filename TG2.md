@@ -1,17 +1,17 @@
 # Modelo de Domínio
 
-De acordo com o sumário do modelo de caso de uso:
+* De acordo com o sumário do modelo de caso de uso:
 "Quando o usuário terminou de visualizar o cardábio  do restaurante e selecionou um ou mais de um  produtos e realizou um pedido"
 podemos afirmar que há classes conceituais commo:usuário,cardábio,restaurante,produto e pedido.
 
-Com a observação,podemos afirmar que o contexto e problema encontrado nesse padrão é semelhante com a padrão "E-commerce: Carrinho de Compras"
+* Com a observação,podemos afirmar que o contexto e problema encontrado nesse padrão é semelhante com a padrão "E-commerce: Carrinho de Compras"
 
 ![image](https://github.com/yangcunwozuisao/Desenvolvimento-de-Sistema-II/assets/144182720/93bf0bce-cea3-4225-925f-170aab9f6242)
 
 por isso,as classes como "produto","pedido" e "carrinho" podem ser adaptado com a padrão.
 
 
-Durante o precesso de entrega ,é necessário ter uma classe que realiza a entrega dos alimentos,de acordo com a lista de categoria,a categoria "Papéis de pessoas ou organizações relacionadas à transação; atores no caso de uso" ,a classe "entregador" é essencial durante o processo.
+* Durante o precesso de entrega ,é necessário ter uma classe que realiza a entrega dos alimentos,de acordo com a lista de categoria,a categoria "Papéis de pessoas ou organizações relacionadas à transação; atores no caso de uso" ,a classe "entregador" é essencial durante o processo.
 
 
 # Prototipação:
