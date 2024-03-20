@@ -11,7 +11,7 @@ podemos afirmar que há classes conceituais commo:usuário,cardábio,restaurante
 por isso,as classes como "produto","pedido" e "carrinho" podem ser adaptado com a padrão.
 
 
-* Durante o precesso de entrega ,é necessário ter uma classe que realiza a entrega dos alimentos,de acordo com a lista de categoria,a categoria "Papéis de pessoas ou organizações relacionadas à transação; atores no caso de uso" ,a classe "entregador" é essencial durante o processo.
+* Durante o precesso de entrega ,é necessário ter uma classe que realiza a entrega dos alimentos,de acordo com a lista de categoria,a categoria "Papéis de pessoas ou organizações relacionadas à transação; atores no caso de uso" ,as classes "entregador" e "funcionárioRestaurante" é essencial durante o processo.
 
 
 # Prototipação:
