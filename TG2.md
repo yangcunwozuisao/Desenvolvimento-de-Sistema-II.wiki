@@ -1,5 +1,6 @@
 # Modelo de Domínio
 
+[link de diagrama de dominio](https://drive.google.com/file/d/1BILvWTvOWJfJZ0dQJ51AC66g33rohryR/view?usp=sharing)
 * De acordo com o sumário do modelo de caso de uso:
 "Quando o usuário terminou de visualizar o cardábio  do restaurante e selecionou um ou mais de um  produtos e realizou um pedido"
 podemos afirmar que há classes conceituais commo:usuário,cardábio,restaurante,produto e pedido.
