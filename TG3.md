@@ -1,4 +1,3 @@
-# Levantamento de Requisitos:
 
 ## Requisitos Funcionais:
 
