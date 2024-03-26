@@ -17,9 +17,9 @@
 7. Os motoristas de entrega devem receber notificações sobre novos pedidos e ter a opção de aceitá-los ou rejeitá-los com base em sua disponibilidade.
 * Caso de Uso Relacionado:Terminar a compra.
 8. Os motoristas devem ter acesso a ferramentas de navegação integradas para ajudá-los a encontrar o caminho mais eficiente para a entrega.
-Caso de Uso Relacionado: Definir endereço Manualmente;
+* Caso de Uso Relacionado: Definir endereço Manualmente;
 10. Os motoristas devem confirmar a entrega bem-sucedida através de uma interação simples no aplicativo, como pressionar um botão.
-
+* Caso de Uso Relacionado: Endereço de usuário;
 
 ## Requisitos Não Funcionais:
 
@@ -31,3 +31,25 @@ A interface do usuário deve ser intuitiva e fácil de usar, com tempos de carre
 O sistema deve estar disponível e funcional 24/7, com tempos de inatividade mínimos e planos de contingência para lidar com falhas.
 ### Segurança:
 Todas as informações do usuário, incluindo dados pessoais e financeiros, devem ser protegidas por medidas de segurança robustas, como criptografia de dados.
+
+## Regras de Negócio:
+
+* Horário de Funcionamento:
+
+Descrição: Os pedidos só podem ser feitos durante o horário de funcionamento dos restaurantes parceiros.
+
+* Limite de Distância para Entrega:
+
+Descrição: As entregas só serão aceitas dentro de uma determinada área geográfica definida previamente.
+
+* Política de Cancelamento:
+
+Descrição: Os clientes têm direito a cancelar o pedido dentro de um determinado período de tempo após a realização do pedido.
+
+* Política de Devolução e Reembolso:
+
+Descrição: Os clientes têm direito a devolver itens com defeito ou incorretos e solicitar um reembolso. O sistema deve fornecer um processo claro e fácil para gerenciar devoluções e reembolsos.
+
+* Promoções e Cupons:
+
+Descrição: O sistema deve oferecer suporte para promoções, descontos e cupons de desconto. Os clientes devem poder aplicar esses cupons durante o processo de finalização do pedido para receber os benefícios correspondentes.
