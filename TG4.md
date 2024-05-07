@@ -13,7 +13,7 @@ Motivo: Apresentar a responsabilidade de criação da instância de classe Contr
 * Aplicado em Carrinho e Estoque.
 
 Motivo: Este padrão recomenda atribuir a responsabilidade a classes que têm a informação necessária para cumpri-la. 
-* O Carrinho conhece os detalhes dos produtos selecionados, enquanto o Estoque conhece a disponibilidade dos itens,ao colocar a responsabilidade pela gestão e fornecimento de informações sobre produtos e estoque nessas classes, o sistema mantém a coesão, facilitando a manutenção e minimizando o acoplamento entre outras partes do sistema.
+O Carrinho conhece os detalhes dos produtos selecionados, enquanto o Estoque conhece a disponibilidade dos itens,ao colocar a responsabilidade pela gestão e fornecimento de informações sobre produtos e estoque nessas classes, o sistema mantém a coesão, facilitando a manutenção e minimizando o acoplamento entre outras partes do sistema.
 
 ## Padrão Controlador 
 * Aplicado em objeto Controlador
